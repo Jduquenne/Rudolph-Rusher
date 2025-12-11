@@ -9,7 +9,7 @@ import { Settings } from './pages/Settings';
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/Rudolph-Rusher">
       <MainLayout>
         <Routes>
           <Route path="/" element={<BootScreen />} />
