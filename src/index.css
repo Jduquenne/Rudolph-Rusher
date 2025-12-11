@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f0fdf4; /* Fond vert très pâle (neige/nature) */
+  color: #1e293b;
+  user-select: none; /* Empêcher la sélection de texte pendant le jeu */
+  touch-action: manipulation; /* Optimisation mobile */
+}
+
+.range-thumb-style {
+  /* Supprime l'apparence par défaut */
+  appearance: none;
+
+  /* WebKit (Chrome/Safari) - Curseur */
+  &::-webkit-slider-thumb {
+    @apply bg-red-500 rounded-full w-5 h-5 shadow-lg;
+    appearance: none; /* Nécessaire ici aussi pour une meilleure compatibilité */
+  }
+
+  /* Mozilla (Firefox) - Curseur */
+  &::-moz-range-thumb {
+    @apply bg-red-500 rounded-full w-5 h-5 shadow-lg;
+    border: none; /* S'assurer qu'il n'y a pas de bordure par défaut */
+  }
+
+  /* Mozilla (Firefox) - Piste (pour assurer la visibilité) */
+  &::-moz-range-track {
+    @apply bg-slate-700;
+  }
+}
