@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter, Routes, Route } from 'react-router-dom';
 import { MainLayout } from './layout/MainLayout';
 import { BootScreen } from './pages/BootScreen';
 import { Menu } from './pages/Menu';
@@ -9,7 +9,7 @@ import { Settings } from './pages/Settings';
 
 function App() {
   return (
-    <BrowserRouter basename="/Rudolph-Rusher">
+    <HashRouter>
       <MainLayout>
         <Routes>
           <Route path="/" element={<BootScreen />} />
@@ -20,7 +20,7 @@ function App() {
           <Route path="/settings" element={<Settings />} /> {/* NOUVELLE ROUTE */}
         </Routes>
       </MainLayout>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 

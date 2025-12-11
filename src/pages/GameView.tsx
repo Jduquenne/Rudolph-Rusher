@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { BASE_POINTS, INITIAL_LIVES, useGameStore, type NeedType, type Reindeer } from '../store/gameStore';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Heart, Utensils, Droplet, Menu } from 'lucide-react';
+import renneImg from '../assets/happy.png';
 import clsx from 'clsx';
 
 export const GameView = () => {
@@ -193,7 +194,7 @@ export const GameView = () => {
                                     layoutConfig.bodySize
                                 )}
                             >
-                                <img src={`/images/reindeers/happy.png`} alt={reindeer.name} />
+                                <img src={renneImg} alt={reindeer.name} />
                             </motion.div>
 
                             {/* Nom du renne (masqué si trop petit/trop nombreux pour garder propre) */}
